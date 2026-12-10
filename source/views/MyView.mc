@@ -73,6 +73,10 @@ class MyView extends Ui.View {
   function onShow() {
     //Sys.println("DEBUG: MyView.onShow()");
 
+    if (Ui.View has :setActionMenuIndicator) {
+      setActionMenuIndicator({:enabled => true});
+    }
+
     // Prepare view
     self.prepare();
 

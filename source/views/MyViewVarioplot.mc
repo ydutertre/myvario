@@ -517,6 +517,10 @@ class MyViewVarioplotDelegate extends Ui.BehaviorDelegate {
     return true;
   }
 
+  function onActionMenu() as Boolean {
+    return onMenu();
+  }
+
   function onSelect() {
     //Sys.println("DEBUG: MyViewVarioplotDelegate.onSelect()");
     if($.iMyViewVarioplotPanZoom) {

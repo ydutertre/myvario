@@ -100,6 +100,10 @@ class MyViewGlobalDelegate extends Ui.BehaviorDelegate {
     return true;
   }
 
+  function onActionMenu() as Boolean {
+    return onMenu();
+  }
+
   function onSelect() {
     //Sys.println("DEBUG: MyViewHeaderDelegate.onSelect()");
     if($.oMyActivity == null) {

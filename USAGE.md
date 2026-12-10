@@ -713,6 +713,7 @@ models. However, use of those models can be confusing, and the watches don't
 provide alert tones, so there are no vario tones, only vibrations. However some approximation of vario tones can be made using system sounds (check [Settings](#settings) -> [Sounds](#sounds) -> `Sound Driver`). ([bug tracker](https://forums.garmin.com/developer/connect-iq/i/bug-reports/attention-playtone-not-fully-suported-on-venu-3)).
 This guide still applies, however the controls are different
 - The Back button is unchanged (bottom right) and can be used to change settings
+- On the Venu 4, accessing the settings requires swiping right on the screen
 - The UP and DOWN buttons (middle left and bottom left on 5 button watches) are
 replaced by SWIPE UP and SWIPE DOWN gestures on the screen
 - The START button (top right on 5 button watches) is replaced by a tap on the

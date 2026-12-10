@@ -102,6 +102,10 @@ class MyViewFwUpdateDelegate extends Ui.BehaviorDelegate {
     return true;
   }
 
+  function onActionMenu() as Boolean {
+    return onMenu();
+  }
+
   function onSelect() {
     Ui.switchToView(new MyViewGeneral(),
                 new MyViewGeneralDelegate(),

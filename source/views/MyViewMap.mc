@@ -132,6 +132,9 @@ class MyViewMap extends Ui.MapTrackView {
     //! Load your resources here
     //! @param dc Device context
     public function onLayout(dc as Gfx.Dc) as Void {
+        if (Ui.View has :setActionMenuIndicator) {
+            setActionMenuIndicator({:enabled => true});
+        }
         View.setLayout(Rez.Layouts.layoutHeader(dc));
         // Load resources
         // ... drawable
@@ -336,6 +339,10 @@ class MyViewMapDelegate extends Ui.BehaviorDelegate {
                     Ui.SLIDE_RIGHT);
         return true;
     }
+    function onActionMenu() as Boolean {
+        return onMenu();
+    }
+
     //! Handle the back event
     //! @return true if handled, false otherwise
     public function onBack() as Boolean {
