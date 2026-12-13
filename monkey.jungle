@@ -13,6 +13,7 @@ round-360x360.excludeAnnotations = noicon
 round-390x390.excludeAnnotations = noicon
 round-416x416.excludeAnnotations = noicon
 round-454x454.excludeAnnotations = noicon
+round-466x466.excludeAnnotations = noicon
 
 d2air.excludeAnnotations = icon
 fenix5plus.excludeAnnotations = icon
@@ -31,7 +32,7 @@ descentmk2s.excludeAnnotations = icon
 descentmk2.excludeAnnotations = icon
 
 # Resources
-d2air.resourcePath = resources; resources-noicon-416x416
+d2air.resourcePath = resources; resources-noicon-390x390
 fenix5plus.resourcePath = resources; resources-noicon-240x240
 fenix5splus.resourcePath = resources; resources-noicon-240x240
 fenix5xplus.resourcePath = resources; resources-noicon-240x240
